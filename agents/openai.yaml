@@ -1,0 +1,6 @@
+interface:
+  display_name: "游戏UI规范"
+  short_description: "生成游戏UI设计系统与规范文档"
+  default_prompt: "Use $game-ui-specification to create a production-ready UI design specification for a mobile game project."
+policy:
+  allow_implicit_invocation: true
